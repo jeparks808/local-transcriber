@@ -1,0 +1,63 @@
+# Local jobs, exports and preferences
+/input/
+/output/
+exports/
+transcripts/
+/logs/
+/config/
+*.log
+*.ltproj
+*.waveform.npy
+*.original.json
+*.raw.json
+*.docx
+*.srt
+*.vtt
+speaker_samples/
+speaker_check.html
+# A transcript exported to the top folder. Files of these types in subfolders are not covered.
+/*.txt
+/*.json
+!/requirements*.txt
+
+# Keep supported recordings out of Git, including files outside input/.
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.opus
+*.aac
+*.wma
+*.aiff
+*.aif
+*.amr
+*.caf
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wmv
+*.m4v
+*.mpg
+*.mpeg
+*.3gp
+*.ts
+
+# Only this public-domain recording belongs in the test suite.
+!/tests/data/public domain interview.m4a
+
+# Personal installation record (machine details, private recording names)
+/docs/REPORT.md
+/docs/CONTINUE.md
+
+# Environment and caches
+/.venv/
+__pycache__/
+*.pyc
+*.tmp
+.claude/
+.env
+.env.*
+!.env.example
